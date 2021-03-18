@@ -5,7 +5,7 @@ I had a bit of trouble with getting the movement working, starting with adding t
 
 ![movement](https://media.discordapp.net/attachments/822154729189670972/822154813193846804/Screenshot_2021-03-18_161143.png)
 ![background initial draft](https://media.discordapp.net/attachments/822154729189670972/822154822831570974/Untitled-3.png)
-![Cacti sprite](https://media.discordapp.net/attachments/822154729189670972/822154822831570974/Untitled-3.png)
+![Cacti sprite](https://media.discordapp.net/attachments/822154729189670972/822154978436317204/Cacti.png)
 
 Theme and Aesthetics: 
 I started to then think about how I wanted it to look and what the setting would be. I am not exactly a proficient artist, but I did make and attempt at a simple background. It was a desert fill of cacti and sand, I darkened it and some tiles to appear more aged and stained by the sand, with orange/brown tinted directional light. To make the background with a series of quads and layered behind the scenes using 3d mode so I could parallax and have better control over the lighting on it. Tiles were mapped using the tile palette/tile map and composite colliders. 
