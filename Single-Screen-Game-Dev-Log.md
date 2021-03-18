@@ -14,12 +14,15 @@ Cinemachine:
 I had relatively little trouble with cinemachine, overall, my level revolves around a follow camera, a group target camera and five stationary cameras that zoom in/ out on a single section, alongside a boundary around it to prevent the player wandering out of bounds. 
 
 examples:
+![Wide angle](https://media.discordapp.net/attachments/822154729189670972/822154822038847528/Screenshot_2021-03-18_163827.png)
+![close up](https://media.discordapp.net/attachments/822154729189670972/822154820449206342/Screenshot_2021-03-18_163908.png)
   
 
 Lifts and Level design:
 The general level design was something I did not really begin planning for till I have the visual style I want to use figured out. A focus on making the game playable was a priority, I struggled with this quite a lot and had many bizarre bugs arise, such as things randomly disappearing.  I ultimately decided on using a cliff side with an overhead cave, as if part of the cliff had collapsed below so the sky and sand could remain visible and work from there. Incorporating elevators marked with orange/white/red particle effects to simulate a patch of sand rising upwards on the wind. I also added simple water effects to give the larger jumps a bit more stakes, or at least inconvenience the player if they are careless when platforming rather than be very punishing and have them respawn to the start when they land there.
 
- 
+![initial draft particle](https://media.discordapp.net/attachments/822154729189670972/822154816578781194/Screenshot_2021-03-18_160217.png)
+![water](https://media.discordapp.net/attachments/822154729189670972/822154818159509524/Screenshot_2021-03-18_164838.png)
 
 Playtesting: 
 Admittedly when play testing came around, my level was not fit for purpose and my level design was bare bones. It was also incredibly buggy. However, I found it to be incredibly useful, as my play testers pointed out severe issues with the speed and movement of the character, as well as flaws with its overall design being unclear and hard to navigate. Which I believe I have since rectified. Though I learned that floaty and somewhat difficult to control characters can also be fun to use.
