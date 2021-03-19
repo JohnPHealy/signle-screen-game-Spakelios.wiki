@@ -27,6 +27,9 @@ The general level design was something I did not really begin planning for till 
 Playtesting: 
 Admittedly when play testing came around, my level was not fit for purpose and my level design was bare bones. It was also incredibly buggy. However, I found it to be incredibly useful, as my play testers pointed out severe issues with the speed and movement of the character, as well as flaws with its overall design being unclear and hard to navigate. Which I believe I have since rectified. Though I learned that floaty and somewhat difficult to control characters can also be fun to use.
 
+Overall, I'm rather happy with the final product. Despite the sheer amount of bugs and issues I encountered. 
+
+
 References:
 
 https://www.deviantart.com/exonto/art/DungeonDoor-751701032
